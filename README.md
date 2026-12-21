@@ -1,4 +1,4 @@
-# NADC
+
 # In Silico Analysis of NadC in Bordetella pertussis
 > BSc Biotechnology course project (BT3170), Manipal University Jaipur, Dec 2024. Supervisor: Dr Sandeep Kumar Srivastava. Not published.
 
