@@ -18,3 +18,5 @@ No model-quality scores (GMQE/QMEAN/Ramachandran); RMSD compares templates, it d
 
 ## Next steps
 Compare with an AlphaFold model, add quality checks, dock known inhibitors.
+## Contribution
+Individual project. Sequence retrieval, alignment, phylogeny, template comparison and write-up by me.
