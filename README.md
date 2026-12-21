@@ -1,22 +1,30 @@
+# In Silico Analysis of NadC in *Bordetella pertussis*
 
-# In Silico Analysis of NadC in Bordetella pertussis
-> BSc Biotechnology course project (BT3170), Manipal University Jaipur, Dec 2024. Supervisor: Dr Sandeep Kumar Srivastava. Not published.
+> **Individual BSc Biotechnology course project**, Manipal University Jaipur, December 2024. Not peer-reviewed or published.
 
 ## Question
-How conserved is NadC (quinolinate phosphoribosyltransferase), and which structural templates best match it?
+How conserved is NadC (nicotinate-nucleotide pyrophosphorylase / quinolinate phosphoribosyltransferase), a NAD biosynthesis enzyme of the whooping-cough pathogen, and which structural templates match it best?
 
 ## Workflow
-NCBI WP_003814746 (301 aa) → BLASTp → Clustal Omega + MEGA 11 (Maximum Likelihood tree) → SWISS-MODEL templates → PyMOL alignment/RMSD
+NCBI protein **WP_003814746** (301 aa) → **BLASTp** → **Clustal Omega** and **MEGA 11** (alignment, Maximum Likelihood tree) → **SWISS-MODEL** templates → **PyMOL** superposition and RMSD.
 
-## Results
-- 19 homologs retrieved, including human QPRT
-- Top templates by identity: A0A484P5I1 (72.3%), 1x1o (50.9%), 7xgl/7xgm (48.9%), 1qpo (47.8%)
-- RMSD vs A0A484P5I1 (Å): 1x1o 0.679, 1qpo 0.810, 7xgl 0.887, 7xgm 1.122
+## Key results
+- BLASTp returned **19 homologs**, mostly bacterial NadC/QPRT structures, plus eukaryotic homologs including **human QPRT (~39% identity)**.
+- Top templates and RMSD against reference model A0A484P5I1:
+
+| Template | Identity | RMSD (Å) |
+|---|---|---|
+| A0A484P5I1 (reference) | 72.33% | – |
+| 1x1o.1.D | 50.92% | 0.679 |
+| 1qpo.3.A | 47.81% | 0.810 |
+| 7xgl.1.A | 48.91% | 0.887 |
+| 7xgm.1.A | 48.91% | 1.122 |
 
 ## Limitations
-No model-quality scores (GMQE/QMEAN/Ramachandran); RMSD compares templates, it doesn't validate a model; human homologs mean inhibitor selectivity would matter.
+RMSD compares templates with the reference model and does not validate a model of NadC. No GMQE/QMEAN/Ramachandran metrics were reported, the tree has no bootstrap values, and the presence of human homologs means inhibitor design would need selectivity.
 
 ## Next steps
-Compare with an AlphaFold model, add quality checks, dock known inhibitors.
-## Contribution
-Individual project. Sequence retrieval, alignment, phylogeny, template comparison and write-up by me.
+Build and quality-check SWISS-MODEL and AlphaFold models, add bootstrap support, map conserved residues in PyMOL, and dock substrates or known QPRT inhibitors.
+
+## Contact
+Ojas Bathla · [LinkedIn](https://www.linkedin.com/in/ojas-bathla)
